@@ -82,7 +82,7 @@ const Works: NextPage = () => {
           </Section>
           <Section delay={0.2}>
             <ContentsGrid
-              href="https://youtu.be/iL3Px_BIiEc"
+              href="https://vimeo.com/395894471"
               title="Teatime"
               thumbnail={teatimeThumb}
             >
@@ -91,7 +91,7 @@ const Works: NextPage = () => {
           </Section>
           <Section delay={0.2}>
             <ContentsGrid
-              href="https://nico.ms/sm35900824"
+              href="https://vimeo.com/392764834"
               title="baby"
               thumbnail={babyThumb}
             >
